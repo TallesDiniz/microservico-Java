@@ -1,0 +1,79 @@
+QUESTIONÁRIO JAVA/POO
+
+1. O que é uma classe?
+Uma classe é um molde que define os dados e comportamentos de um tipo de objeto.
+Exemplo Prático: Public class Aluno { String nome; double nota1; double nota2;}
+
+=====================================================================================================
+2. O que é um objeto?
+É uma instância de uma classe.
+Exemplo Prático: Aluno aluno = new Aluno();
+
+=====================================================================================================
+3. O que é assinatura de um método?
+É basicamente a identidade de um método, seu nome, os tipos e a ordem dos parâmetros.
+O compilador utiliza essa assinatura de método para diferenciar e identificar de outros métodos.
+
+=====================================================================================================
+4. Descreva a assinatura de um método:
+public double calcularMedia(double nota1, double nota2)
+A assinatura é calcularMedia(nome do método) e (double nota1, double nota2) é o tipo + o nome da variável
+
+=====================================================================================================
+5. Descreva o retorno de um método:
+É o valor que o método devolve após sua execução.
+Exemplo prático: return (nota1 + nota2) / 2
+
+=====================================================================================================
+6. Defina escopo:
+Escopo é onde uma variável existe e pode ser acessada, fora do seu escopo essa variável não existe.
+Existe também o escopo de uma classe onde tudo que é declarado nela só existe nessa classe
+E também existe o escopo de um método onde as variáveis são declaradas dentro do método
+
+=====================================================================================================
+7. Defina variável global:
+É quando uma variável é declarada dentro da classe mas fora dos métodos, sendo acessível por todos os
+métodos da classe.
+
+=====================================================================================================
+8. Defina variável local:
+É a variável que é declarada dentro de um método existindo apenas quando o método é executado.
+
+=====================================================================================================
+9. O que é um construtor?
+É um método com o mesmo nome de uma classe, sem tipo e retorno
+É chamado quando um objeto é criado com new
+Serve para inicializar os atributos de um objeto.
+Exemplo prático:
+public Aluno(String nome, double nota1, double nota2) {
+    this.nome = nome;
+    this.nota1 = nota1;
+    this.nota2 = nota2;
+}
+
+=====================================================================================================
+10. O que é herança?
+É quando uma classe herda(extends) os atributos de outra classe chamada classe pai, podendo
+reutilizar e sobrescrever comportamentos.
+Exemplo prático: public class Aluno extends Pessoa {...}
+
+=====================================================================================================
+11. O que é uma interface?
+É um "contrato" que define quais métodos uma classe deve implementar(implements), garantindo que
+classes diferentes sigam o mesmo padrão
+Exemplo prático: public interface Calcular {double calcularMedia}
+
+=====================================================================================================
+12. O que é uma classe abstrata?
+É uma classe que não pode ser instanciada, ela pode ter métodos concretos e abstratos.
+Serve como base obrigatória para as classes que a herdam.
+Exemplo prático: public abstract class Entidade {abstract int getId();}
+
+=====================================================================================================
+13. O que é encapsulamento?
+É usado para proteger os atributos de uma classe usando private, expondo-os de forma controlada
+via getters e setters, garantindo que ninguém altere dados internos de forma inesperada ou incorreta.
+Exemplo prático:
+private String nome;
+public String getNome() { return nome; }
+public void setNome(String nome) {this.nome = nome}
