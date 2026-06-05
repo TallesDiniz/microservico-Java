@@ -4,7 +4,7 @@ Microserviço Java com Spring Boot para cálculo de médias escolares.
 
 ## Tecnologias
 - Java 17
-- Spring Boot 3.2.0
+- Spring Boot 4.0.6
 - Maven
 
 ## Como rodar
